@@ -53,6 +53,7 @@ export class DashboardNewComponent implements OnInit {
  ```
 4)Exclude from Analysis: If the empty methods are necessary and cannot be modified, you can configure SonarQube to exclude these methods from analysis.
 
+
 ## Severity: Medium
 
 II) Unexpected var, use let or const instead.
