@@ -17,6 +17,11 @@ src/app/modules/reports/reports/reports.component.ts
 
 ### Solution:
 Use any of the following solutions
+
+
+
+
+
 1.Add a Comment: If the function is intentionally left empty, you can add a comment explaining why.
 export class DashboardNewComponent implements OnInit {
    constructor() { 
